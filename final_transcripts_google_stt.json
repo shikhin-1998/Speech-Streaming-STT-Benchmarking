@@ -1,0 +1,290 @@
+[
+  {
+    "transcript": "Come in.",
+    "confidence": 0.8033890724182129
+  },
+  {
+    "transcript": " It's spelling me. Yes, hi, um, Harris, I'll be your doctor today. Um, let me just wash my hands really quick.",
+    "confidence": 0.8612308502197266
+  },
+  {
+    "transcript": " Um, would you prefer misspelling me? Or would you? Can I call you again Pat's? Fine? Great. Well, it's nice to meet you. Nice to meet you. Um,",
+    "confidence": 0.8182403445243835
+  },
+  {
+    "transcript": " Can you tell me why you're here today? I have a terrible headache, it looks really bad. Um is there anything else besides your headache that you want to address here today at the clinical partner know? It's just that except I am concerned. I just recently changed insurance companies and I'm not sure this is going to be covered yet, all right.",
+    "confidence": 0.9517689943313599
+  },
+  {
+    "transcript": " Um was there anything? Um because uh what we can do is while we're talking and I'm doing your history and physical um I will have my office secretary looking to do the insurance plan that you have. All right? So you don't have to worry about that. Sounds good. Okay, sounds great. Um, is there anything else? No, I just, this is just really bad. Okay.",
+    "confidence": 0.9065295457839966
+  },
+  {
+    "transcript": " So what I'd like to do today and um this let's let's take a look at what's causing your headache. All right um I will go over history physical okay and then um we'll do that again in a physical exam and then we will look into your insurance policy and make sure that's all okay. You know, taken care of. Is that sounds like a good plan for you. Yeah. That's that's good. Perfect. Um,",
+    "confidence": 0.8826048970222473
+  },
+  {
+    "transcript": " So tell me a little bit more about this. The head head pain that you're having well. Um, it started about 3 days ago and um uh, nothing has helped it. It's, it's just laid me flat. I um, haven't been able to go to work.",
+    "confidence": 0.9877002835273743
+  },
+  {
+    "transcript": " um,",
+    "confidence": 0.9595301747322083
+  },
+  {
+    "transcript": " it's um, nothing's helped. I I, um, it's it's all over. Um, I it really bad when I moved. So I'm trying not to move too much and the light is bothering me a lot. Okay, um, and unfortunately, I can't dim the lights in this room but so it's okay. I'll try to go quickly and, um, it'll be okay if I took some notes. Oh sure. All right.",
+    "confidence": 0.9028332233428955
+  },
+  {
+    "transcript": " So you said this headache started about 3 days ago. Yeah, okay. Um,",
+    "confidence": 0.8863734602928162
+  },
+  {
+    "transcript": " Was there any um anything that brought it on anything unusual that happened? Maybe 3 days ago? Not really know. Okay.",
+    "confidence": 0.9253794550895691
+  },
+  {
+    "transcript": " Um, can you tell me? Uh anything that makes it better is there. Oh, nothing's made it better. I I took some Tylenol. I tried Motrin, nothing. Um I just try not to move too much, all right?",
+    "confidence": 0.8809777498245239
+  },
+  {
+    "transcript": " Um, is there anything that makes it worse? Yeah. Like movement movement, um, and and light. Okay. And um, it's just constant though, there's, you know, it doesn't, it's just constant. It's, it's all over, okay.",
+    "confidence": 0.857642412185669
+  },
+  {
+    "transcript": " um, so if you had to rate on a Pain Scale,",
+    "confidence": 0.8634682297706604
+  },
+  {
+    "transcript": " Zero being no pain, 10 being the worst pain you've ever had. That's a 10. I've never had a headache like this. Okay. Yeah. That sounds really bad. Um, now as far as radiation does it move does that. You said the head, the pain is all up but in the front of your head, it's kind of all over. Okay. Um, but it also, I've got this shooting pain down my neck and my neck is, is very stiff, okay? Um, but it's not it's it's it's the entire head, tie your head, okay? Yeah. Um,",
+    "confidence": 0.9216433763504028
+  },
+  {
+    "transcript": " As far as in the in the timing you said that started 3 days ago. But as you said as a constant yeah it it it it it it it started gradually. But once once it",
+    "confidence": 0.8989072442054749
+  },
+  {
+    "transcript": " Got there. It's hasn't gone away. It doesn't",
+    "confidence": 0.9608950614929199
+  },
+  {
+    "transcript": " get better. It doesn't get worse. It's just the same. Okay?",
+    "confidence": 0.9737016558647156
+  },
+  {
+    "transcript": " Reception of what you think is going on.",
+    "confidence": 0.945102334022522
+  },
+  {
+    "transcript": " I just I can hardly think it's so painful. I",
+    "confidence": 0.9506018757820129
+  },
+  {
+    "transcript": " I just um, because it's so bad. I was afraid. Um my neighbor um, had a headache and ignored it last year and uh he's suddenly started having seizures and it turns out he had a",
+    "confidence": 0.9571242928504944
+  },
+  {
+    "transcript": " Um, a brain tumor. So I thought I, I just should come in and, you know, yeah, I can understand your concern. Um,",
+    "confidence": 0.8974096179008484
+  },
+  {
+    "transcript": " What, how is it? Impacting your daily life?",
+    "confidence": 0.9637449979782104
+  },
+  {
+    "transcript": " I can't go to work. Um,",
+    "confidence": 0.9126115441322327
+  },
+  {
+    "transcript": " Uh I can't do anything. Yeah. Um so it sounds like it's really impacting your life. Yeah, I can't. Okay.",
+    "confidence": 0.8999295234680176
+  },
+  {
+    "transcript": " um,",
+    "confidence": 0.9421859383583069
+  },
+  {
+    "transcript": " it's okay. I would like to go some talk about a little bit about your medical history and your social history, all right. Um, can you tell me as far as your medical history have? Do you have any medical conditions? I should be aware of, um, not. Um, I was diagnosed with high blood pressure about 3 years ago, but",
+    "confidence": 0.900833249092102
+  },
+  {
+    "transcript": " Uh we've been addressing it with diet changes and okay, it's been monitored. Yeah I go in yearly. I had been just in",
+    "confidence": 0.7807053923606873
+  },
+  {
+    "transcript": "Usually I had been just and it's been well controlled. So. Okay, go. I haven't been on medication but other than that,",
+    "confidence": 0.9240577816963196
+  },
+  {
+    "transcript": " I haven't had any problems, okay. Um, any surgical history know, um, any hospitalizations know, all right? Um, and you said your, um, the only medicine you're taking was the Tylenol and they didn't help. Yeah. Okay.",
+    "confidence": 0.8934731483459473
+  },
+  {
+    "transcript": " Um, do you have any drug allergies?",
+    "confidence": 0.8948054313659668
+  },
+  {
+    "transcript": " No, no. Okay.",
+    "confidence": 0.9231817126274109
+  },
+  {
+    "transcript": " Um, what about family history?",
+    "confidence": 0.8893982768058777
+  },
+  {
+    "transcript": " Um, do you have any medical history of headaches or in my family, right?",
+    "confidence": 0.9423312544822693
+  },
+  {
+    "transcript": " Oh, you know, my mom said she used to get migraines when she was in her 20s and 30s. Um, okay, but I don't remember her saying. Anything else about it. My sister, uh I have 1 sister, she's she's healthy my dad. Uh, he has a high blood pressure rather than that, he's healthy and",
+    "confidence": 0.922368049621582
+  },
+  {
+    "transcript": " About it. I don't I don't have any kids. All right. Um",
+    "confidence": 0.835235059261322
+  },
+  {
+    "transcript": " It's all right. I I would",
+    "confidence": 0.5615150928497314
+  },
+  {
+    "transcript": " like to ask you some social History questions that",
+    "confidence": 0.9650251865386963
+  },
+  {
+    "transcript": " Um, just for there are records. Um, do you smoke? Uh, yeah, I do. Okay. Um, is it? Um, cigarettes or chewing? Oh, yes. And how much do you smoke about a half? A pack a day. Okay. Uh, what about alcohol? I don't drink. Okay. Um,",
+    "confidence": 0.8684925436973572
+  },
+  {
+    "transcript": " Also, um, are you married? Yeah, I'm married. Okay. And children know. Okay. And um,",
+    "confidence": 0.9620489478111267
+  },
+  {
+    "transcript": " Just uh some some just some additional questions is um um.",
+    "confidence": 0.9612299203872681
+  },
+  {
+    "transcript": " Looking at your kind of giant history, are you? Um, last menstrual period. Oh I'm in menopause. Okay.",
+    "confidence": 0.8613594770431519
+  },
+  {
+    "transcript": " Um, so going back into the history again. Um, have you, um,",
+    "confidence": 0.9750669598579407
+  },
+  {
+    "transcript": " You said your mom had migraines, um, earlier on, um, have you been around and you know, other you haven't been nauseous or have you been? I've been nauseous. Um, uh in fact, I threw up twice early on, okay. Uh, because when I move it makes me nauseous okay. Um, nothing out of the ordinary or the past couple weeks have you been on any trips or anything or actually a week ago? I was in, um, North Carolina for a family reunion, okay?",
+    "confidence": 0.9349426031112671
+  },
+  {
+    "transcript": " And there was a 4 year old who was sick there. I I don't know what they had, but they, I guess, I guess they ended up taking them into the emergency right? I don't know.",
+    "confidence": 0.872697114944458
+  },
+  {
+    "transcript": " Um so let me just so summarize to make sure I've got everything straight so far is um you started having an onset of a severe headache about 3 days ago. Um, it's worse with movement and light really makes it hurt bad. Um, it's a 10 out of 10 pain and you're also complaining of a stiff neck with that. Yes. Um, it came on gradually and it's been constant pain in the frontal area, um, medical history, you're in hyper, you have high blood pressure but that's controlled with diet. Uh, no surge go history, know, really hospitalizations. Um, the pain that was in really impacting your day-to-day living your daily life. Um, you to try to town almost trained, it didn't help, otherwise no medications, um, you've got the family history of your mom with migraines. Otherwise you're, um, family is healthy. Yeah. Uh, you smoke about a half a pack a day you don't drink, um,",
+    "confidence": 0.8591575622558594
+  },
+  {
+    "transcript": " And then you were you did you said you took a trip about a week ago or 2 weeks ago? Yeah.",
+    "confidence": 0.9532014727592468
+  },
+  {
+    "transcript": " Week ago. Uh, yeah, I don't know.",
+    "confidence": 0.7860514521598816
+  },
+  {
+    "transcript": " It was in North Carolina, all right.",
+    "confidence": 0.8446146845817566
+  },
+  {
+    "transcript": " um,",
+    "confidence": 0.9650961756706238
+  },
+  {
+    "transcript": " Yeah, I can understand your concern. You about your friends, you said that it was having seizures um,",
+    "confidence": 0.9444940090179443
+  },
+  {
+    "transcript": " I've just never had this kind of pain before. Yeah. And I can understand that and, you know, um, so what I would like to do is, um,",
+    "confidence": 0.9944676160812378
+  },
+  {
+    "transcript": " We've pretty much gone over your the history. What I'd like to do is uh complete a physical exam, okay? Um, do some testing. All right, um and I want to ask too if there's any other concerns, I need to address before we get to that final exam, okay?",
+    "confidence": 0.9339544177055359
+  },
+  {
+    "transcript": " That, that sounds good. Okay, sounds great. Okay.",
+    "confidence": 0.9064704179763794
+  },
+  {
+    "transcript": " All right. Hi, I'm Deb. I'm your degree standardized patient, right? Nice job. Um, I'm going to uh,",
+    "confidence": 0.8347935080528259
+  },
+  {
+    "transcript": " Give you some feedback on your communication skills in this encounter. But before I do, how did you feel it? Went",
+    "confidence": 0.9650964140892029
+  },
+  {
+    "transcript": " um,",
+    "confidence": 0.9602308869361877
+  },
+  {
+    "transcript": " I'm pretty good. I was, I was nervous at first, I think and um, just trying to make sure that, um, I was getting all your patient information so we could, you know, make sure we got the correct tests and yeah, yeah. You know? Yeah, yeah. How did you feel when you when you walked in, you feel pretty comfortable? Uh, I think I got more comfortable as we sat down and got to talk, I could see that. Yeah, good.",
+    "confidence": 0.9708935618400574
+  },
+  {
+    "transcript": "I could see that. Yeah, good. Okay. Um, well, I thought you did a, a nice job. Uh, you had an appropriate introduction. I introduced yourself first and last name sha cans. Um, I think you have a very warm demeanor and you're comfortable, uh, which uh, makes me as a patient comfortable. You did, um, ex, uh, elicit, my chief complaint and asked about any other concerns. And that's when I told you, I was also concerned about my insurance. So that was another, uh, thing on the agenda. So you did set a mutual agenda asked me if I agreed",
+    "confidence": 0.943979024887085
+  },
+  {
+    "transcript": " and so we had a clear roadmap going forward. So you did. Um, you hit all those real? Well, you your first question tell me about this pain or, um, that was a nice open-ended question. So, allowed me to then tell my story, um, followed up with some more, um,",
+    "confidence": 0.9792735576629639
+  },
+  {
+    "transcript": " pointed questions to for clarification on, um,",
+    "confidence": 0.896956741809845
+  },
+  {
+    "transcript": " and you had, you're an active listener, had good contact I contact and um,",
+    "confidence": 0.9701434373855591
+  },
+  {
+    "transcript": " could do a little bit more, um,",
+    "confidence": 0.9977930188179016
+  },
+  {
+    "transcript": " uh, reflective listening, um, just to little points where you could verify, um, check for accuracy or maybe paraphrase as, as I'm going through through. Um, you did a nice summary, uh, in the middle. That's good. But just a little bit more reflection on that to let me know as a patient that you're hearing me. Um,",
+    "confidence": 0.9542853832244873
+  },
+  {
+    "transcript": " You asked my perspective of what I thought was going on and then you got the story, um, of my fear that maybe I've got a brain tumor. Oh no. Yeah.",
+    "confidence": 0.9542876482009888
+  },
+  {
+    "transcript": " So um, I thought you had nice flow logical. Um, uh sequence of questioning. Um",
+    "confidence": 0.9779136180877686
+  },
+  {
+    "transcript": " Little bit of signposting. We just covered this and now we're going to do that. I I heard that once. Um, and as these um, interviews get longer, you're going to want to sign post between each, um, section, I've taken your history now, I'd like to go into, um, a, a physical exam that kind of thing. Um, did a nice summary in the middle, uh, you move through quickly. So you attended to um the timeline you did. Ask permission permission to ask some um,",
+    "confidence": 0.9730396270751953
+  },
+  {
+    "transcript": " Uh, social questions, maybe you want to mention. Um, social questions may not be a a flag for me that this is this could be personal or uncomfortable. Maybe I'm going to ask a little more. Some personal questions here. Is that? All right with you? Just so I'm social question. Sounds fine to me until you start asking something that might sound personal, so you might use the word some more personal. Okay, perfect questions here, uh, non non-judgmental. Didn't, you know, didn't Ben? And I, when, when I said I smoke half a pack, um, you have nice, uh, vocal range, I contact. UM,",
+    "confidence": 0.9388246536254883
+  },
+  {
+    "transcript": " Comfortable demeanor. So, uh, that, um, felt real good. And then, um, you, uh, did a summary, uh, at the end and um, asked",
+    "confidence": 0.9707383513450623
+  },
+  {
+    "transcript": " Did you ask do anything else?",
+    "confidence": 0.9434149861335754
+  },
+  {
+    "transcript": " Okay so anything else before um we do a physical exam so it was very nice nice and counter. Well thank you so much.",
+    "confidence": 0.947139322757721
+  },
+  {
+    "transcript": " Nice meeting you you too.",
+    "confidence": 0.9538463354110718
+  }
+]
